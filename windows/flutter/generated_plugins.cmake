@@ -3,11 +3,14 @@
 #
 
 list(APPEND FLUTTER_PLUGIN_LIST
+<<<<<<< HEAD
   cloud_firestore
   firebase_auth
   firebase_core
   syncfusion_pdfviewer_windows
   url_launcher_windows
+=======
+>>>>>>> a4369edfccc803b5408cccf315abf639adde278b
 )
 
 list(APPEND FLUTTER_FFI_PLUGIN_LIST

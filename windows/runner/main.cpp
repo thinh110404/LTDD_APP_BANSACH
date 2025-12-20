@@ -27,7 +27,11 @@ int APIENTRY wWinMain(_In_ HINSTANCE instance, _In_opt_ HINSTANCE prev,
   FlutterWindow window(project);
   Win32Window::Point origin(10, 10);
   Win32Window::Size size(1280, 720);
+<<<<<<< HEAD
   if (!window.Create(L"ebook1", origin, size)) {
+=======
+  if (!window.Create(L"ebook_app", origin, size)) {
+>>>>>>> a4369edfccc803b5408cccf315abf639adde278b
     return EXIT_FAILURE;
   }
   window.SetQuitOnClose(true);

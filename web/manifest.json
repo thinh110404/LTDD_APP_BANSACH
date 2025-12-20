@@ -1,6 +1,11 @@
 {
+<<<<<<< HEAD
     "name": "ebook1",
     "short_name": "ebook1",
+=======
+    "name": "ebook_app",
+    "short_name": "ebook_app",
+>>>>>>> a4369edfccc803b5408cccf315abf639adde278b
     "start_url": ".",
     "display": "standalone",
     "background_color": "#0175C2",

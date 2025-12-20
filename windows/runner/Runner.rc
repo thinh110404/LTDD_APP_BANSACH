@@ -90,12 +90,21 @@ BEGIN
         BLOCK "040904e4"
         BEGIN
             VALUE "CompanyName", "com.example" "\0"
+<<<<<<< HEAD
             VALUE "FileDescription", "ebook1" "\0"
             VALUE "FileVersion", VERSION_AS_STRING "\0"
             VALUE "InternalName", "ebook1" "\0"
             VALUE "LegalCopyright", "Copyright (C) 2025 com.example. All rights reserved." "\0"
             VALUE "OriginalFilename", "ebook1.exe" "\0"
             VALUE "ProductName", "ebook1" "\0"
+=======
+            VALUE "FileDescription", "ebook_app" "\0"
+            VALUE "FileVersion", VERSION_AS_STRING "\0"
+            VALUE "InternalName", "ebook_app" "\0"
+            VALUE "LegalCopyright", "Copyright (C) 2025 com.example. All rights reserved." "\0"
+            VALUE "OriginalFilename", "ebook_app.exe" "\0"
+            VALUE "ProductName", "ebook_app" "\0"
+>>>>>>> a4369edfccc803b5408cccf315abf639adde278b
             VALUE "ProductVersion", VERSION_AS_STRING "\0"
         END
     END
